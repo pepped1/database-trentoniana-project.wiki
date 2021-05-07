@@ -1,5 +1,7 @@
 # Welcome to the Trentoniana Transcription & Database Implementation wiki!
 
+## By Nina Brossa, Sarah Hoffman, Dean Peppe, and Alyssa Popper
+
 ##### Table of Contents  
 - [Project Information](#project-information)
 - [Project Diagrams](#project-diagrams)
