@@ -8,6 +8,7 @@
   * [ER Diagram](#er-diagram)
   * [Schema Diagram](#schema-diagram)
 - [Projected Statistics](#projected-statistics)
+- [Project Documents](#project-documents)
 
 ## Project Information
 
@@ -23,11 +24,11 @@ To use our project as a direct replacement to the old website, there would be se
 
 ### ER Diagram
 
-![erdiagram](https://raw.githubusercontent.com/pepped1/database-trentoniana-project/main/docs/ER%20Diagram.png)
+![erdiagram](https://raw.githubusercontent.com/TCNJ-degoodj/stage-v-group-5/main/docs/ER%20Diagram.png?token=ANAPQFFG72VLTAHOYXZF5TDAT3TZK)
 
 ### Schema Diagram
 
-![schema](https://raw.githubusercontent.com/pepped1/database-trentoniana-project/main/docs/Schema%20Diagram.png)
+![schema](https://raw.githubusercontent.com/TCNJ-degoodj/stage-v-group-5/main/docs/Schema%20Diagram.png?token=ANAPQFCRXCTC5SHZMMV2WALAT3TZ6)
 
 ## Projected Statistics
 
@@ -36,3 +37,9 @@ To use our project as a direct replacement to the old website, there would be se
 **Estimated Average number of searches:** 2,218 total views of all files/74= 30
 
 **Estimated Types of searches:** By keywords, participants, and date
+
+## Project Documents
+
+[Presentation Slides](https://github.com/pepped1/database-trentoniana-project/blob/main/docs/Final%20Presentation%20Slides.pdf)
+
+[Final Report](https://github.com/pepped1/database-trentoniana-project/blob/main/docs/Final%20Project%20Report.pdf)
