@@ -21,11 +21,11 @@ To use our project as a direct replacement to the old website, there would be se
 
 ### ER Diagram
 
-![erdiagram](https://raw.githubusercontent.com/TCNJ-degoodj/stage-v-group-5/main/docs/ER%20Diagram.png?token=ANAPQFFG72VLTAHOYXZF5TDAT3TZK)
+![erdiagram](https://raw.githubusercontent.com/pepped1/database-trentoniana-project/main/docs/ER%20Diagram.png)
 
 ### Schema Diagram
 
-![schema](https://raw.githubusercontent.com/TCNJ-degoodj/stage-v-group-5/main/docs/Schema%20Diagram.png?token=ANAPQFCRXCTC5SHZMMV2WALAT3TZ6)
+![schema](https://raw.githubusercontent.com/pepped1/database-trentoniana-project/main/docs/Schema%20Diagram.png)
 
 ## Projected Statistics
 
